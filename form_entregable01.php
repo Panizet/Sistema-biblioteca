@@ -41,6 +41,7 @@
         <a href="mostrar_libros.php" class="btn">Mostrar Libros</a>
         <a href="eliminar_libros.php" class="btn">Eliminar Libro</a>
         <a href="actualizar_libros.php" class="btn">Actualizar Libro</a>
+        <a href="export_excel.php" class="btn btn-success">Exportar a Word</a>
     </div>
 
     <script>
